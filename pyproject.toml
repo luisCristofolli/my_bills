@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=42","wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "my_bills"
+version = "0.1.0"
+description = "Gerenciador de contas pessoais em Python"
+authors = [{name="Luis Cristofolli", email="lcristofolli.cwb@hotmail.com"}]
+dependencies = []
+
+[tool.black]
+line-length = 88
+target-version = ['py311']
